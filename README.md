@@ -1,8 +1,13 @@
 # game-ui-ux-pro-max
 
-**Game UX/UI design intelligence skill for Claude Code** — PC, console, mobile, and web games.
+**Game UX/UI design intelligence skills for Claude Code** — PC, console, mobile, and web games.
 
-A research-grounded skill that gives Claude deep game UX/UI expertise: HUD design, menus, game feel/juice, input & controller navigation, onboarding/FTUE, game accessibility, platform certification, and ethical monetization UX.
+Two complementary skills:
+
+- **`game-ui-ux-pro-max`** — the UX half: does the UI *work*? HUD design, menus, game feel/juice, input & controller navigation, onboarding/FTUE, game accessibility, platform certification, and ethical monetization UX. Research-grounded (Hodent, Swink, GAG/XAG).
+- **`game-ui-taste`** — the aesthetic half: does the UI have an *identity*? Anti-generic art direction: banned defaults (engine-gray panels, cyan holograms, clipart fantasy frames), 12 art direction archetypes with reference games (Persona 5 kinetic brutalism, Destiny cartographic elegance, Hollow Knight hand-drawn ornament…), per-element visual craft, game typography, UI color scripting, and motion identity.
+
+They cross-reference each other: taste never ships without passing the UX skill's readability/input/feedback gates.
 
 ## Foundations
 
@@ -28,14 +33,14 @@ Every rule traces back to published frameworks:
 
 ```bash
 git clone https://github.com/byandresfe/game-ui-ux-pro-max.git
-cp -r game-ui-ux-pro-max/game-ui-ux-pro-max ~/.claude/skills/
+cp -r game-ui-ux-pro-max/game-ui-ux-pro-max game-ui-ux-pro-max/game-ui-taste ~/.claude/skills/
 ```
 
 Windows (PowerShell):
 
 ```powershell
 git clone https://github.com/byandresfe/game-ui-ux-pro-max.git
-Copy-Item -Recurse game-ui-ux-pro-max\game-ui-ux-pro-max $env:USERPROFILE\.claude\skills\
+Copy-Item -Recurse game-ui-ux-pro-max\game-ui-ux-pro-max, game-ui-ux-pro-max\game-ui-taste $env:USERPROFILE\.claude\skills\
 ```
 
 Or drop the `game-ui-ux-pro-max/` folder into your project's `.claude/skills/` so every collaborator gets it on clone.
@@ -49,8 +54,10 @@ The skill auto-activates when your request matches game UI/UX work:
 - *"Hits don't feel weighty"* → feedback stack: hit-flash + hitmarker + damage numbers + hitstop, with juice discipline
 - *"Get my game to AAA accessibility standards"* → grayscale pass, XAG subtitle standards, remapping, QTE alternatives
 - *"Porting from PC to Switch and mobile"* → gamepad-first navigation, dynamic glyphs, safe zones, touch targets
+- *"My menus look generic / default / engine-stock"* → `game-ui-taste`: fiction interrogation, archetype DNA, banned-defaults scan
+- *"Define the visual identity for my game's UI"* → `game-ui-taste`: identity kit (fonts, palette, panel language, motion tokens), hero screens first
 
-Force it explicitly with `/game-ui-ux-pro-max` or "use the game ux skill".
+Force them explicitly with `/game-ui-ux-pro-max` or `/game-ui-taste`.
 
 ## License
 

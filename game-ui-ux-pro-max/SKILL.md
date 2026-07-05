@@ -34,6 +34,7 @@ Use this Skill when the task involves **game interfaces, player feedback, game f
 - Pure gameplay logic, physics, netcode, or AI with no player-facing surface
 - Backend/live-ops infrastructure
 - Non-game apps and websites → use `ui-ux-pro-max` instead
+- Pure aesthetics/art direction of game UI (visual identity, theming, style archetypes) → use `game-ui-taste`; this skill still gates its output on readability/input/feedback
 
 **Decision criteria**: If the task changes what the **player sees, hears, feels, or does through the interface**, use this Skill.
 
